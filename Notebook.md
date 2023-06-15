@@ -11,3 +11,9 @@ Welcome to the Drupal-Cantonese.github.io wiki!
 [@KayL](https://www.drupal.org/u/KayL), [@charlesc](https://www.drupal.org/u/charlesc), [@iamalwayslost](https://www.drupal.org/u/iamalwayslost)
 攜手共建，聯繫我：onexin@qq.com
 
+2023.5.20 晴
+
+眾里尋他千百度。
+
+驀然回首，那人卻在，香港粵語處。
+
