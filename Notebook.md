@@ -1,5 +1,8 @@
 Welcome to the Drupal-Cantonese.github.io wiki!
 
+2023.6.15
+
+“路雖遠，行則將至。 事雖難，做則必成。 ”
 
 2023.5.24
 
